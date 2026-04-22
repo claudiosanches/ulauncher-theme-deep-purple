@@ -1,0 +1,106 @@
+/**
+ * Deep Purple Theme for Ulauncher
+ * 
+ * Color Definitions
+ */
+
+/* Main window colors */
+@define-color window_shadow rgba(0, 0, 0, 0.5);
+@define-color window_bg rgba(49, 11, 77, 0.9);
+@define-color window_border rgba(44, 14, 67, 1.0);
+@define-color prefs_background rgba(255, 255, 255, 0.08);
+
+/* Input field and selection colors */
+@define-color selected_bg_color #9062b4;
+@define-color selected_fg_color #dedada;
+@define-color input_color #dedada;
+@define-color caret_color #dedada;
+
+/* Result item colors */
+@define-color item_name #dedada;
+@define-color item_text rgba(222, 218, 218, 0.7);
+@define-color item_box_selected rgba(144, 98, 180, 0.4);
+@define-color item_text_selected #dedada;
+@define-color item_name_selected #dedada;
+@define-color item_shortcut_color rgba(222, 218, 218, 0.5);
+@define-color item_shortcut_color_sel #dedada;
+
+/**
+ * Global Application Styles
+ */
+.app {
+  margin: 40px -12px;
+  border: none;
+  border-radius: 15px;
+  background-color: @window_bg;
+  box-shadow: 0 3px 7px 1px rgba(0, 0, 0, 0.32), 0 0 0 1px @window_border;
+}
+
+/**
+ * Search Input Styles
+ */
+.input {
+  padding: 5px 0 5px 7px;
+  color: @input_color;
+  font-size: 170%;
+}
+
+.input *:selected,
+.input *:focus,
+*:selected:focus {
+  background-color: alpha(@selected_bg_color, 0.9);
+  color: @selected_fg_color;
+}
+
+/**
+ * Result List and Item Styles
+ */
+.result-box {
+  margin: 0 6px -4px 6px;
+}
+
+.item-name {
+  color: @item_name;
+}
+
+.item-text {
+  color: @item_text;
+}
+
+.item-shortcut {
+  color: @item_shortcut_color;
+  font-size: 90%;
+}
+
+/* Selected item highlighting */
+.selected.item-box {
+  border-radius: 5px;
+  background-color: @item_box_selected;
+}
+
+.selected.item-box .item-name {
+  color: @item_name_selected;
+}
+
+.selected.item-box .item-text {
+  color: @item_text_selected;
+}
+
+.selected.item-box .item-shortcut {
+  color: @item_shortcut_color_sel;
+}
+
+/**
+ * Preference Button and Window Overrides
+ */
+.prefs-btn {
+  opacity: 0.8;
+}
+
+.prefs-btn:hover {
+  background-color: @prefs_background;
+}
+
+.no-window-shadow {
+  margin: -20px;
+}
