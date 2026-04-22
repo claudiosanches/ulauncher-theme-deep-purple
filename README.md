@@ -6,6 +6,10 @@ A modern, polished dark purple theme for Ulauncher.
 
 ![Screenshot](screenshot.png)
 
+> [!TIP]
+> **Wallpaper:** Default from ZorinOS 18  
+> **Icons:** [Tela-circle-icon-theme](https://github.com/vinceliuice/Tela-circle-icon-theme)
+
 ## Installation
 
 Run the following command to clone the theme directly into your Ulauncher user themes directory:
